@@ -15,7 +15,7 @@ argument-hint: "Optional: topic or title. If omitted, derives from current sessi
 
 # Blog Post
 
-Takes session work, a PR, or a topic and turns it into a technical blog post for [madebygps/madebygpsblog](https://github.com/madebygps/madebygpsblog). Inspired by the prose style of [mitchellh.com/writing](https://mitchellh.com/writing): technical, honest, problem-first, no bullet lists, no fluff.
+Takes session work, a PR, or a topic and turns it into a technical blog post for [madebygps/madebygpsblog](https://github.com/madebygps/madebygpsblog). Inspired by the prose style of [madebygps.com/blog](https://www.madebygps.com/blog/verify-time-wall-clock/): technical, honest, problem-first, no bullet lists, no fluff.
 
 ## Output Contract
 
